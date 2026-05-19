@@ -1,0 +1,31 @@
+# Terraform local files
+.terraform/
+.terraform.lock.hcl
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+terraform.tfstate
+terraform.tfstate.backup
+
+# Terraform variable files that may contain sensitive values
+*.tfvars
+*.tfvars.json
+
+# SSH private keys
+*.pem
+*.key
+id_rsa
+id_ed25519
+
+# AWS credentials and local config
+.aws/
+credentials
+config
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code local settings
+.vscode/
